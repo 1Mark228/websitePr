@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Геометрия 7–9 класс • Методический материал</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">Skebob</div>
+    <nav class="nav">
+      <a href="index.html" class="nav__link">Теория</a>
+      <a href="methods.html" class="nav__link active">Методичка</a>
+      <a href="tasks.html" class="nav__link">Задачки</a>
+      <a href="calculator.html" class="nav__link">Калькулятор</a>
+      <a href="profile.html" class="nav__link">Профиль</a>
+    </nav>
+    <button id="theme-toggle" class="btn-toggle">Тёмная тема</button>
+  </header>
+
+  <main class="content">
+    <h1>Методический материал (ОГЭ и продвинутые задачи)</h1>
+
+    <div class="accordion">
+      <!-- 1 Треу -->
+      <section class="accordion-item">
+        <h2 class="accordion-header">Треугольники</h2>
+        <div class="accordion-body">
+          <div class="problem">
+            <p><strong>Задача 1.1:</strong> В треугольнике ABC угол A = 50°, угол B = 70°. Найдите угол C.</p>
+            <button class="btn-show-solution">Показать решение</button>
+            <div class="solution hidden">
+              <p>Сумма углов треугольника 180°: 180 - (50 + 70) = <strong>60°</strong></p>
+            </div>
+          </div>
+
+          <div class="problem">
+            <p><strong>Задача 1.2:</strong> Стороны 3 см, 4 см и 8 см. Существует ли треугольник?</p>
+            <button class="btn-show-solution">Показать решение</button>
+            <div class="solution hidden">
+              <p>3 + 4 = 7 < 8 → <strong>Не существует</strong> (нарушено неравенство треугольника)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2 Паралл прям -->
+      <section class="accordion-item">
+        <h2 class="accordion-header">Параллельные прямые</h2>
+        <div class="accordion-body">
+          <div class="problem">
+            <p><strong>Задача 2.1:</strong> Внешний угол при вершине C = 120°, ∠A:∠B = 2:1. Найдите углы A и B.</p>
+            <button class="btn-show-solution">Показать решение</button>
+            <div class="solution hidden">
+              <p>∠A + ∠B = 120°, 2x + x = 120 → x=40° → <strong>80° и 40°</strong></p>
+            </div>
+          </div>
+
+          <div class="problem">
+            <p><strong>Задача 2.2:</strong> Прямые a || b, секущая образует угол 45°. Найдите все образованные углы.</p>
+            <button class="btn-show-solution">Показать решение</button>
+            <div class="solution hidden">
+              <p>Соответственные углы: 45°, 135°, 45°, 135°</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3 Четырёхуг -->
+      <section class="accordion-item">
+        <h2 class="accordion-header">Четырёхугольники</h2>
+        <div class="accordion-body">
+          <div class="problem">
+            <p><strong>Задача 3.1:</strong> Диагонали ромба 12 см и 16 см. Найдите площадь.</p>
+            <button class="btn-show-solution">Показать решение</button>
+            <div class="solution hidden">
+              <p>S = (12×16)/2 = <strong>96 см²</strong></p>
+            </div>
+          </div>
+
+          <div class="problem">
+            <p><strong>Задача 3.2:</strong> В трапеции основания 5 см и 9 см, высота 4 см. Найдите среднюю линию.</p>
+            <button class="btn-show-solution">Показать решение</button>
+            <div class="solution hidden">
+              <p>m = (5 + 9)/2 = <strong>7 см</strong></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 Окружн -->
+      <section class="accordion-item">
+        <h2 class="accordion-header">Окружность</h2>
+        <div class="accordion-body">
+          <div class="problem">
+            <p><strong>Задача 4.1:</strong> Радиус окружности 5 см. Хорда удалена от центра на 3 см. Найдите её длину.</p>
+            <button class="btn-show-solution">Показать решение</button>
+            <div class="solution hidden">
+              <p>Половина хорды: √(5² - 3²) = 4 см → <strong>8 см</strong></p>
+            </div>
+          </div>
+
+          <div class="problem">
+            <p><strong>Задача 4.2:</strong> Центральный угол 60°, радиус 10 см. Найдите длину дуги.</p>
+            <button class="btn-show-solution">Показать решение</button>
+            <div class="solution hidden">
+              <p>L = (60/360)×2π×10 = <strong>10π/3 см</strong></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5 Площ и объём -->
+      <section class="accordion-item">
+        <h2 class="accordion-header">Площади и объёмы</h2>
+        <div class="accordion-body">
+          <div class="problem">
+            <p><strong>Задача 5.1:</strong> Стороны треугольника 5, 6, 7 см. Найдите площадь по формуле Герона.</p>
+            <button class="btn-show-solution">Показать решение</button>
+            <div class="solution hidden">
+              <p>p = (5+6+7)/2 = 9 → S = √(9×4×3×2) = <strong>6√6 см²</strong></p>
+            </div>
+          </div>
+
+          <div class="problem">
+            <p><strong>Задача 5.2:</strong> Объём пирамиды 120 см³, площадь основания 30 см². Найдите высоту.</p>
+            <button class="btn-show-solution">Показать решение</button>
+            <div class="solution hidden">
+              <p>h = (3×120)/30 = <strong>12 см</strong></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6 Подоб треуг -->
+      <section class="accordion-item">
+        <h2 class="accordion-header">Подобие треугольников</h2>
+        <div class="accordion-body">
+          <div class="problem">
+            <p><strong>Задача 6.1:</strong> Коэффициент подобия AB относительно DE = 0,5. AB=4 см. Найдите DE.</p>
+            <button class="btn-show-solution">Показать решение</button>
+            <div class="solution hidden">
+              <p>DE = AB/0,5 = AB×2 = <strong>8 см</strong></p>
+            </div>
+          </div>
+
+          <div class="problem">
+            <p><strong>Задача 6.2:</strong> Докажите подобие треугольников со сторонами 3-4-5 и 6-8-10.</p>
+            <button class="btn-show-solution">Показать решение</button>
+            <div class="solution hidden">
+              <p>Соотношение сторон 1:2 → треугольники подобны</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 Векторы -->
+      <section class="accordion-item">
+        <h2 class="accordion-header">Векторы</h2>
+        <div class="accordion-body">
+          <div class="problem">
+            <p><strong>Задача 7.1:</strong> Найдите вектор 2a - b, если a(3,4) и b(-2,1).</p>
+            <button class="btn-show-solution">Показать решение</button>
+            <div class="solution hidden">
+              <p>2a = (6,8), -b = (2,-1) → <strong>(8,7)</strong></p>
+            </div>
+          </div>
+
+          <div class="problem">
+            <p><strong>Задача 7.2:</strong> Найдите середину отрезка AB, если A(-1,5) и B(3,-3).</p>
+            <button class="btn-show-solution">Показать решение</button>
+            <div class="solution hidden">
+              <p>M = ((-1+3)/2, (5-3)/2) = <strong>(1,1)</strong></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8 Тригономет -->
+      <section class="accordion-item">
+        <h2 class="accordion-header">Тригонометрия</h2>
+        <div class="accordion-body">
+          <div class="problem">
+            <p><strong>Задача 8.1:</strong> В треугольнике угол A=45°, B=60°, BC=8 см. Найдите AC.</p>
+            <button class="btn-show-solution">Показать решение</button>
+            <div class="solution hidden">
+              <p>По теореме синусов: AC = (8×sin60°)/sin45° = <strong>4√6 см</strong></p>
+            </div>
+          </div>
+
+          <div class="problem">
+            <p><strong>Задача 8.2:</strong> Гипотенуза 10 см, угол α=30°. Найдите противолежащий катет.</p>
+            <button class="btn-show-solution">Показать решение</button>
+            <div class="solution hidden">
+              <p>sin30° = x/10 → x = <strong>5 см</strong></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9 Коорд геом -->
+      <section class="accordion-item">
+        <h2 class="accordion-header">Координатная геометрия</h2>
+        <div class="accordion-body">
+          <div class="problem">
+            <p><strong>Задача 9.1:</strong> Найдите расстояние между точками A(2,3) и B(5,7).</p>
+            <button class="btn-show-solution">Показать решение</button>
+            <div class="solution hidden">
+              <p>AB = √((5-2)² + (7-3)²) = <strong>5</strong></p>
+            </div>
+          </div>
+
+          <div class="problem">
+            <p><strong>Задача 9.2:</strong> Составьте уравнение окружности с центром (-2,3) и радиусом 4.</p>
+            <button class="btn-show-solution">Показать решение</button>
+            <div class="solution hidden">
+              <p>(x+2)² + (y-3)² = <strong>16</strong></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Skebob. Все права защищены.</p>
+  </footer>
+
+  <script>
+  (function(){
+    document.addEventListener('DOMContentLoaded', function(){
+      const buttons = document.querySelectorAll('.btn-show-solution');
+      const state = JSON.parse(localStorage.getItem('solutionsState') || '{}');
+
+      buttons.forEach((btn, index) => {
+        const solution = btn.nextElementSibling;
+        const isVisible = state[`sol${index}`];
+        
+        if(isVisible) {
+          solution.classList.remove('hidden');
+          btn.textContent = 'Скрыть решение';
+        }
+
+        btn.addEventListener('click', () => {
+          solution.classList.toggle('hidden');
+          const nowVisible = !solution.classList.contains('hidden');
+          btn.textContent = nowVisible ? 'Скрыть решение' : 'Показать решение';
+          state[`sol${index}`] = nowVisible;
+          localStorage.setItem('solutionsState', JSON.stringify(state));
+        });
+      });
+    });
+  })();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

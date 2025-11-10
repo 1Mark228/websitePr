@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Геометрия 7–9 класс • Практические задачи</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">Skebob</div>
+    <nav class="nav">
+      <a href="index.html" class="nav__link">Теория</a>
+      <a href="methods.html" class="nav__link">Методичка</a>
+      <a href="tasks.html" class="nav__link active">Задачки</a>
+      <a href="calculator.html" class="nav__link">Калькулятор</a>
+      <a href="profile.html" class="nav__link">Профиль</a>
+    </nav>
+    <button id="theme-toggle" class="btn-toggle">Тёмная тема</button>
+  </header>
+
+  <main class="content">
+    <h1>Практические задачи по геометрии</h1>
+    
+    <!-- Блок 1: Треугольники -->
+    <section class="topic-section">
+      <h2>Треугольники</h2>
+      <div class="task" id="task1">
+        <p><strong>1.</strong> В треугольнике ABC угол A = 50°, угол B = 70°. Найдите угол C (в градусах)</p>
+        <input type="number" class="task-input" id="answer1" />
+        <button class="btn-check" data-task="task1">Проверить</button>
+        <p class="feedback" id="fb1"></p>
+      </div>
+      
+      <div class="task" id="task2">
+        <p><strong>2.</strong> Стороны треугольника 3 см, 4 см и 5 см. Является ли он прямоугольным?</p>
+        <select class="task-select" id="answer2">
+          <option value="">Выберите ответ</option>
+          <option value="yes">Да</option>
+          <option value="no">Нет</option>
+        </select>
+        <button class="btn-check" data-task="task2">Проверить</button>
+        <p class="feedback" id="fb2"></p>
+      </div>
+    </section>
+
+    <!-- Блок 2: Четырехугольники -->
+    <section class="topic-section">
+      <h2>Четырехугольники</h2>
+      <div class="task" id="task3">
+        <p><strong>3.</strong> Диагонали ромба равны 6 см и 8 см. Найдите площадь (в см²)</p>
+        <input type="number" class="task-input" id="answer3" />
+        <button class="btn-check" data-task="task3">Проверить</button>
+        <p class="feedback" id="fb3"></p>
+      </div>
+      
+      <div class="task" id="task4">
+        <p><strong>4.</strong> В трапеции основания равны 5 см и 9 см, а высота 4 см. Найдите среднюю линию (в см)</p>
+        <input type="number" step="0.1" class="task-input" id="answer4" />
+        <button class="btn-check" data-task="task4">Проверить</button>
+        <p class="feedback" id="fb4"></p>
+      </div>
+    </section>
+
+    <!-- Блок 3: Окружность -->
+    <section class="topic-section">
+      <h2>Окружность</h2>
+      <div class="task" id="task5">
+        <p><strong>5.</strong> Радиус окружности равен 5 см. Найдите длину окружности (в см, π оставить как pi)</p>
+        <input type="text" class="task-input" id="answer5" placeholder="Пример: 3pi" />
+        <button class="btn-check" data-task="task5">Проверить</button>
+        <p class="feedback" id="fb5"></p>
+      </div>
+      
+      <div class="task" id="task6">
+        <p><strong>6.</strong> Центральный угол равен 60°, радиус окружности 6 см. Найдите длину дуги (в см, π оставить как pi)</p>
+        <input type="text" class="task-input" id="answer6" placeholder="Пример: 3pi" />
+        <button class="btn-check" data-task="task6">Проверить</button>
+        <p class="feedback" id="fb6"></p>
+      </div>
+    </section>
+
+    <!-- Блок 4: Площади и объемы -->
+    <section class="topic-section">
+      <h2>Площади и объемы</h2>
+      <div class="task" id="task7">
+        <p><strong>7.</strong> Стороны треугольника 5 см, 6 см, 7 см. Найдите площадь по формуле Герона (в см²)</p>
+        <input type="number" step="0.01" class="task-input" id="answer7" />
+        <button class="btn-check" data-task="task7">Проверить</button>
+        <p class="feedback" id="fb7"></p>
+      </div>
+      
+      <div class="task" id="task8">
+        <p><strong>8.</strong> Объем цилиндра равен 100π см³, высота 4 см. Найдите радиус основания (в см)</p>
+        <input type="number" step="0.1" class="task-input" id="answer8" />
+        <button class="btn-check" data-task="task8">Проверить</button>
+        <p class="feedback" id="fb8"></p>
+      </div>
+    </section>
+
+    <!-- Блок 5: Подобие треугольников -->
+    <section class="topic-section">
+      <h2>Подобие треугольников</h2>
+      <div class="task" id="task9">
+        <p><strong>9.</strong> Коэффициент подобия треугольников k=2. Площадь меньшего треугольника 5 см². Найдите площадь большего (в см²)</p>
+        <input type="number" class="task-input" id="answer9" />
+        <button class="btn-check" data-task="task9">Проверить</button>
+        <p class="feedback" id="fb9"></p>
+      </div>
+    </section>
+
+    <!-- Блок 6: Векторы -->
+    <section class="topic-section">
+      <h2>Векторы</h2>
+      <div class="task" id="task10">
+        <p><strong>10.</strong> Найдите модуль вектора AB, если A(1,2) и B(4,6)</p>
+        <input type="number" class="task-input" id="answer10" />
+        <button class="btn-check" data-task="task10">Проверить</button>
+        <p class="feedback" id="fb10"></p>
+      </div>
+    </section>
+
+    <!-- Блок 7: Тригонометрия -->
+    <section class="topic-section">
+      <h2>Тригонометрия</h2>
+      <div class="task" id="task11">
+        <p><strong>11.</strong> В прямоугольном треугольнике гипотенуза 10 см, угол α=30°. Найдите противолежащий катет (в см)</p>
+        <input type="number" step="0.1" class="task-input" id="answer11" />
+        <button class="btn-check" data-task="task11">Проверить</button>
+        <p class="feedback" id="fb11"></p>
+      </div>
+    </section>
+
+    <!-- Блок 8: Координатная геометрия -->
+    <section class="topic-section">
+      <h2>Координатная геометрия</h2>
+      <div class="task" id="task12">
+        <p><strong>12.</strong> Найдите расстояние между точками A(2,3) и B(5,7)</p>
+        <input type="number" step="0.01" class="task-input" id="answer12" />
+        <button class="btn-check" data-task="task12">Проверить</button>
+        <p class="feedback" id="fb12"></p>
+      </div>
+    </section>
+
+    <!-- Блок 9: Построения -->
+    <section class="topic-section">
+      <h2>Геометрические построения</h2>
+      <div class="task" id="task13">
+        <p><strong>13.</strong> Сколько осей симметрии у правильного пятиугольника?</p>
+        <input type="number" class="task-input" id="answer13" />
+        <button class="btn-check" data-task="task13">Проверить</button>
+        <p class="feedback" id="fb13"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Skebob. Все права защищены.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="tasks.js"></script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Геометрия 7–9 класс • Теория</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">Skebob</div>
+    <nav class="nav">
+      <a href="index.html" class="nav__link active">Теория</a>
+      <a href="methods.html" class="nav__link">Методичка</a>
+      <a href="tasks.html" class="nav__link">Задачки</a>
+      <a href="calculator.html" class="nav__link">Калькулятор</a>
+      <a href="profile.html" class="nav__link">Профиль</a>
+    </nav>
+    <button id="theme-toggle" class="btn-toggle">Тёмная тема</button>
+  </header>
+
+  <main class="content">
+    <h1>Теоретический раздел</h1>
+
+    <!-- Существующие темы… -->
+    <section id="triangles" class="topic">
+      <h2>1. Треугольники</h2>
+      <p>
+        Площадь треугольника: <strong>S = &frac12;·a·h</strong> (где a - основание)<br/>
+        Теорема Пифагора: <strong>c<sup>2</sup> = a<sup>2</sup> + b<sup>2</sup></strong>
+      </p>
+      <div class="image-placeholder"><img src="images\1-plo.jpg" height="100%"><img src="images\1-pef.jpg" height="100%"></div>
+    </section>
+
+    <section id="circles" class="topic">
+      <h2>2. Окружности и круги</h2>
+      <p>
+        Длина окружности: <strong>L = 2πR</strong><br/>
+        Площадь круга: <strong>S = πR<sup>2</sup></strong>
+      </p>
+      <div class="image-placeholder"><img src="images\2-okr.jpg" height="100%"><img src="images\2-kru.png" height="100%"></div>
+    </section>
+
+    <section id="polygons" class="topic">
+      <h2>3. Многоугольники</h2>
+      <p>
+        Сумма углов n‑угольника: <strong>(n–2)·180°</strong><br/>
+        Площадь правильного n‑угольника: <strong>S = (n·a<sup>2</sup>)/(4·tan(π/n))</strong>
+      </p>
+      <div class="image-placeholder"><img src="images\3-ugl.jpg" height="100%"><img src="images\3-mno.png" height="100%"></div>
+    </section>
+
+    <!-- Новые, более продвинутые темы -->
+  <!-- Блок 4: Окружность -->
+<section id="circles" class="topic">
+  <h2>4. Окружность</h2>
+  <div class="theory-block">
+    <h3>Касательная к окружности</h3>
+    <p>Касательная перпендикулярна радиусу в точке касания</p>
+    <div class="image-placeholder">
+      <img src="images\4-kas.png" height="100%">
+    </div>
+
+    <h3>Центральные и вписанные углы</h3>
+    <p>∠вписанный = ½∠центрального</p>
+    <div class="image-placeholder">
+      <img src="images\4-vpi.jpg" height="100%">
+    </div>
+
+    <h3>Теорема о хордах</h3>
+    <p>AM·MB = CM·MD</p>
+  </div>
+</section>
+
+<!-- Блок 5: Площади и объёмы -->
+<section id="area-volume" class="topic">
+  <h2>5. Площади и объёмы</h2>
+  <div class="theory-block">
+    <h3>Формула Герона</h3>
+    <p>S = √[p(p-a)(p-b)(p-c)]<br>где p = (a+b+c)/2</p>
+
+    <h3>Объёмы тел</h3>
+    <ul>
+      <li>Призма: V = S<sub>осн</sub>·h</li>
+      <li>Пирамида: V = ⅓S<sub>осн</sub>·h</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Блок 6: Подобие треугольников -->
+<section id="similarity" class="topic">
+  <h2>6. Подобие треугольников</h2>
+  <div class="theory-block">
+    <h3>Признаки подобия</h3>
+    <ul>
+      <li>По двум углам (AA)</li>
+      <li>По двум сторонам и углу (SAS)</li>
+      <li>По трём сторонам (SSS)</li>
+    </ul>
+    
+    <h3>Свойства подобия</h3>
+    <p>Отношение площадей = k²<br>где k - коэффициент подобия</p>
+    <div class="image-placeholder">
+      <img src="images\6-svo.jpg" height="100%" width="100%">
+    </div>
+  </div>
+</section>
+
+<!-- Блок 7: Векторы -->
+<section id="vectors" class="topic">
+  <h2>7. Векторы</h2>
+  <div class="theory-block">
+    <h3>Основные понятия</h3>
+    <p>Модуль вектора: |AB| = √[(x₂-x₁)² + (y₂-y₁)²]</p>
+    <div class="image-placeholder">
+      <img src="images\7-slo.jpg" height="100%"><img src="images\7-zak.png" height="100%">
+    </div>
+
+    <h3>Операции</h3>
+    <ul>
+      <li>Сложение: правило треугольника</li>
+      <li>Умножение на скаляр</li>
+      <li>Координаты середины: M[(x₁+x₂)/2, (y₁+y₂)/2]</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Блок 8: Тригонометрия -->
+<section id="trigonometry" class="topic">
+  <h2>8. Тригонометрия</h2>
+  <div class="theory-block">
+    <h3>Соотношения в треугольнике</h3>
+    <p>sin α = против.катет/гипотенуза<br>
+    cos α = прил.катет/гипотенуза</p>
+    <div class="image-placeholder">
+      <img src="images\8-vso.jpg" height="100%">
+    </div>
+
+    <h3>Теоремы</h3>
+    <ul>
+      <li>Синусов: a/sinA = b/sinB = 2R</li>
+      <li>Косинусов: c² = a² + b² - 2ab·cosC</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Блок 9: Координатная геометрия -->
+<section id="coordinate-geometry" class="topic">
+  <h2>9. Координатная геометрия</h2>
+  <div class="theory-block">
+    <h3>Уравнения</h3>
+    <ul>
+      <li>Прямой: y = kx + b</li>
+      <li>Окружности: (x-a)² + (y-b)² = R²</li>
+    </ul>
+    <div class="image-placeholder">
+      <img src="images\9-plo.gif" height="100%">
+    </div>
+
+    <h3>Расстояние до прямой</h3>
+    <p>d = |Ax₀ + By₀ + C|/√(A²+B²)</p>
+  </div>
+</section>
+
+<!-- Блок 10: Построения -->
+<section id="constructions" class="topic">
+  <h2>10. Геометрические построения</h2>
+  <div class="theory-block">
+    <h3>Основные операции</h3>
+    <ul>
+      <li>Построение биссектрисы</li>
+      <li>Деление отрезка (теорема Фалеса)</li>
+      <li>Построение правильных многоугольников</li>
+    </ul>
+    <div class="image-placeholder">
+      <img src="images\10-fal.jpg" height="100%">
+    </div>
+  </div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Skebob. Все права защищены.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

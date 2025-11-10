@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Геометрия 7–9 класс • Профиль</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .results-table {
+      border-collapse: collapse;
+      width: 100%;
+      background: #fff;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+      margin-top: 20px;
+    }
+    .results-table th, .results-table td {
+      border: 1px solid #ccc;
+      padding: 8px 10px;
+      text-align: left;
+    }
+    .results-table th {
+      background: #f0f0f0;
+    }
+    .empty {
+      padding: 20px;
+      color: #666;
+    }
+    .btn-clear {
+      background-color: #ff4c4c;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 15px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+      margin-top: 15px;
+    }
+    .btn-clear:hover {
+      background-color: #e13a3a;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">Skebob</div>
+    <nav class="nav">
+      <a href="index.html" class="nav__link">Теория</a>
+      <a href="methods.html" class="nav__link">Методичка</a>
+      <a href="tasks.html" class="nav__link">Задачки</a>
+      <a href="calculator.html" class="nav__link">Калькулятор</a>
+      <a href="profile.html" class="nav__link active">Профиль</a>
+    </nav>
+    <button id="theme-toggle" class="btn-toggle">Тёмная тема</button>
+  </header>
+
+  <main class="content">
+    <h1>Мой профиль</h1>
+    <p>Здесь отображаются результаты выполненных задач:</p>
+
+    <div id="results-container">
+      <p class="empty">Загрузка данных...</p>
+    </div>
+
+    <button id="clear-btn" class="btn-clear">Очистить результаты</button>
+    <p id="clear-message" style="color:green; margin-top:10px;"></p>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Skebob. Все права защищены.</p>
+  </footer>
+
+  <script>
+  // результ
+  function loadResults() {
+    fetch('api/view_results.php')
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, 'text/html');
+        const table = doc.querySelector('table');
+        const container = document.getElementById('results-container');
+        container.innerHTML = '';
+        if (table) {
+          container.appendChild(table);
+        } else {
+          container.innerHTML = '<p class="empty">Пока нет сохранённых результатов.</p>';
+        }
+      })
+      .catch(err => {
+        document.getElementById('results-container').innerHTML =
+          '<p class="empty">Ошибка при загрузке результатов.</p>';
+        console.error('Ошибка загрузки:', err);
+      });
+  }
+
+  // откр стр
+  loadResults();
+
+  // очист
+  document.getElementById('clear-btn').addEventListener('click', () => {
+    if (!confirm('Вы уверены, что хотите удалить все результаты?')) return;
+
+    fetch('api/clear_results.php', { method: 'POST' })
+      .then(res => res.json())
+      .then(data => {
+        const msg = document.getElementById('clear-message');
+        if (data.status === 'ok') {
+          msg.textContent = data.message;
+          msg.style.color = 'green';
+          loadResults();
+        } else {
+          msg.textContent = 'Ошибка: ' + data.message;
+          msg.style.color = 'red';
+        }
+      })
+      .catch(err => {
+        const msg = document.getElementById('clear-message');
+        msg.textContent = 'Ошибка соединения.';
+        msg.style.color = 'red';
+        console.error(err);
+      });
+  });
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

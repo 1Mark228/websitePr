@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Геометрия 7–9 класс • Калькулятор</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">Skebob</div>
+    <nav class="nav">
+      <a href="index.html" class="nav__link">Теория</a>
+      <a href="methods.html" class="nav__link">Методичка</a>
+      <a href="tasks.html" class="nav__link">Задачки</a>
+      <a href="calculator.html" class="nav__link active">Калькулятор</a>
+      <a href="profile.html" class="nav__link">Профиль</a>
+    </nav>
+    <button id="theme-toggle" class="btn-toggle">Тёмная тема</button>
+  </header>
+
+  <main class="content">
+    <h1>Калькулятор по формулам</h1>
+
+    <div class="calculator">
+      <label for="formula-select">Выберите формулу:</label>
+      <select id="formula-select">
+        <option value="triangle-area">Площадь треугольника (½·a·h)</option>
+        <option value="circle-circumference">Длина окружности (2πR)</option>
+        <option value="circle-area">Площадь круга (πR²)</option>
+        <option value="polygon-area">Площадь правильного n-угольника ((n·a²)/(4·tan(π/n)))</option>
+      </select>  
+
+      <div id="inputs-container" class="inputs">
+      </div>
+
+      <button id="calc-btn" class="btn-calc">Вычислить</button>
+      <p id="calc-result" class="result"></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Skebob. Все права защищены.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="calculator.js"></script>
+  
+</body>
+</html>
